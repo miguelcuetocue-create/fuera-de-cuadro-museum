@@ -1,0 +1,347 @@
+[
+  {
+    "tipo_registro": "pelicula",
+    "criterio_analitico": "Violencias, poder, interseccionalidad, resistencia y pregunta son lectura curatorial fundamentada; no citas ni descripción de escenas no verificadas.",
+    "id": "1",
+    "title": "Ellas hablan",
+    "director": "Sarah Polley",
+    "year": "2022",
+    "country": "Estados Unidos",
+    "kind": "Ficción",
+    "synopsis": "Tras descubrir agresiones sexuales sistemáticas, mujeres de una comunidad religiosa aislada deliberan sobre su futuro.",
+    "context": "Adaptación de la novela de Miriam Toews; la acción se sitúa en 2010. No es un documental ni una reconstrucción judicial.",
+    "characters": [
+      "Ona",
+      "Salome",
+      "Mariche"
+    ],
+    "violence": [
+      "Sexual",
+      "Psicológica",
+      "Religiosa e institucional"
+    ],
+    "power": "Autoridad masculina y presión religiosa sobre el perdón.",
+    "intersection": "Género, aislamiento territorial, alfabetización y dependencia comunitaria.",
+    "resistance": "Deliberación colectiva y autodeterminación.",
+    "question": "¿Puede existir perdón libre cuando permanecer implica seguir sometidas?",
+    "sources": [
+      "https://www.bfi.org.uk/film/7b151a32-5b9e-5dfb-b397-01af088b55f2/women-talking",
+      "https://www.celluloidportraits.com/documenti/pressbook/Women%20Talking-Il%20diritto%20di%20scegliere%20-%20Pressbook%20inglese.pdf"
+    ],
+    "notes": [],
+    "image": "",
+    "resources": []
+  },
+  {
+    "tipo_registro": "pelicula",
+    "criterio_analitico": "Violencias, poder, interseccionalidad, resistencia y pregunta son lectura curatorial fundamentada; no citas ni descripción de escenas no verificadas.",
+    "id": "2",
+    "title": "En tierra de hombres",
+    "director": "Niki Caro",
+    "year": "2005",
+    "country": "Estados Unidos",
+    "kind": "Ficción",
+    "synopsis": "Josey Aimes ingresa a una mina de hierro para sostener a sus hijos y denuncia el acoso contra las trabajadoras.",
+    "context": "Minnesota; adaptación ficcionalizada de Class Action, sobre la experiencia de Lois Jenson y otras demandantes. Josey no debe confundirse con una persona histórica.",
+    "characters": [
+      "Josey Aimes",
+      "Glory"
+    ],
+    "violence": [
+      "Acoso sexual laboral",
+      "Física",
+      "Psicológica",
+      "Revictimización judicial"
+    ],
+    "power": "Empresa, jerarquías laborales masculinizadas y comunidad que penaliza la denuncia.",
+    "intersection": "Género, clase trabajadora y maternidad.",
+    "resistance": "Denuncia judicial y solidaridad entre trabajadoras.",
+    "question": "¿Qué cuesta denunciar cuando el empleo y la pertenencia comunitaria están en juego?",
+    "sources": [
+      "https://participant.com/campaign/north-country/",
+      "https://www.clarabingham.com/films/north-country/"
+    ],
+    "notes": [],
+    "image": "",
+    "resources": []
+  },
+  {
+    "tipo_registro": "pelicula",
+    "criterio_analitico": "Violencias, poder, interseccionalidad, resistencia y pregunta son lectura curatorial fundamentada; no citas ni descripción de escenas no verificadas.",
+    "id": "3",
+    "title": "Señorita María, la falda de la montaña",
+    "director": "Rubén Mendoza",
+    "year": "2017",
+    "country": "Colombia",
+    "kind": "Documental",
+    "synopsis": "Retrato de María Luisa y de su vida campesina, su historia familiar, su fe y su relación con los animales.",
+    "context": "Boavita, Boyacá: entorno rural conservador y católico; la exclusión se articula con la historia familiar.",
+    "characters": [
+      "María Luisa Fuentes Burgos"
+    ],
+    "violence": [
+      "Discriminación por expresión e identidad de género",
+      "Psicológica",
+      "Simbólica"
+    ],
+    "power": "Normas familiares, comunitarias y religiosas sobre los cuerpos.",
+    "intersection": "Género, ruralidad, territorio y exclusión social.",
+    "resistance": "Persistencia cotidiana, cuidado y afirmación de una forma propia de vivir.",
+    "question": "¿Quién decide qué vidas merecen reconocimiento dentro de una comunidad?",
+    "sources": [
+      "https://www.proimagenescolombia.com/secciones/cine_colombiano/peliculas_colombianas/pelicula_plantilla.php?id_pelicula=2238"
+    ],
+    "notes": [
+      "La fuente emplea formulaciones de género hoy problemáticas; no se reproducen. No se atribuye una autoidentificación específica no verificada."
+    ],
+    "image": "",
+    "resources": []
+  },
+  {
+    "tipo_registro": "pelicula",
+    "criterio_analitico": "Violencias, poder, interseccionalidad, resistencia y pregunta son lectura curatorial fundamentada; no citas ni descripción de escenas no verificadas.",
+    "id": "4",
+    "title": "Cuando las aguas se juntan",
+    "director": "Margarita Martínez Escallón",
+    "year": "2023",
+    "country": "Colombia",
+    "kind": "Documental",
+    "synopsis": "Mujeres afectadas por la guerra se organizan por la paz, confrontan actores armados y promueven justicia y sanación colectiva.",
+    "context": "Conflicto armado colombiano y construcción territorial de paz; incluye luchas judiciales por violencia sexual y alternativas a la economía de la cocaína.",
+    "characters": [],
+    "violence": [
+      "Sexual en el conflicto",
+      "Armada",
+      "Estructural"
+    ],
+    "power": "Actores armados, economías de guerra y barreras de acceso a justicia.",
+    "intersection": "Género, territorio y experiencias diferenciadas de la guerra; no se asigna pertenencia étnica individual sin verificación.",
+    "resistance": "Organización, litigio, escucha y construcción de paz.",
+    "question": "¿Por qué las constructoras de paz siguen encontrando obstáculos para decidir sobre sus territorios?",
+    "sources": [
+      "https://www.proimagenescolombia.com/secciones/cine_colombiano/peliculas_colombianas/pelicula_plantilla.php?id_pelicula=2920"
+    ],
+    "notes": [
+      "Nombres individuales de participantes: no verificados en la fuente consultada; se omiten."
+    ],
+    "image": "",
+    "resources": []
+  },
+  {
+    "tipo_registro": "pelicula",
+    "criterio_analitico": "Violencias, poder, interseccionalidad, resistencia y pregunta son lectura curatorial fundamentada; no citas ni descripción de escenas no verificadas.",
+    "id": "5",
+    "title": "La mujer del animal",
+    "director": "Víctor Gaviria",
+    "year": "2016",
+    "country": "Colombia",
+    "kind": "Ficción",
+    "synopsis": "Amparo es raptada por Libardo y obligada a convivir con él bajo violencia y vigilancia; busca sobrevivir y proteger a su hija.",
+    "context": "Barrio marginado de Medellín; historia basada en hechos reales, con una comunidad intimidada que no interviene.",
+    "characters": [
+      "Amparo",
+      "Libardo, el Animal"
+    ],
+    "violence": [
+      "Sexual",
+      "Física",
+      "Psicológica",
+      "Privación de libertad"
+    ],
+    "power": "Dominación del agresor, complicidad familiar y silencio comunitario.",
+    "intersection": "Género, juventud y marginalidad socioeconómica.",
+    "resistance": "Supervivencia, cuidado y ruptura del silenciamiento, sin convertir la resistencia en obligación de la víctima.",
+    "question": "¿Cómo se vuelve colectivo el poder de un agresor cuando quienes lo rodean callan?",
+    "sources": [
+      "https://www.proimagenescolombia.com/secciones/cine_colombiano/peliculas_colombianas/pelicula_plantilla.php?id_pelicula=2199",
+      "https://www.proimagenescolombia.com/secciones/pantalla_colombia/breves_plantilla.php?id_noticia=7915"
+    ],
+    "notes": [
+      "Año: circulación en TIFF en 2016; la ficha de Proimágenes registra 2017. Se conserva explícitamente la diferencia entre circulación y catalogación nacional."
+    ],
+    "image": "",
+    "resources": []
+  },
+  {
+    "tipo_registro": "pelicula",
+    "criterio_analitico": "Violencias, poder, interseccionalidad, resistencia y pregunta son lectura curatorial fundamentada; no citas ni descripción de escenas no verificadas.",
+    "id": "6",
+    "title": "Las hermanas de la Magdalena",
+    "director": "Peter Mullan",
+    "year": "2002",
+    "country": "Reino Unido · Irlanda",
+    "kind": "Ficción",
+    "synopsis": "Jóvenes internadas en una institución católica son obligadas a trabajar en una lavandería y sometidas a humillaciones y castigos.",
+    "context": "Irlanda, 1964; instituciones de las Magdalenas y castigo moral de mujeres consideradas transgresoras.",
+    "characters": [
+      "Margaret",
+      "Bernadette",
+      "Rose/Patricia",
+      "Crispina",
+      "Sister Bridget"
+    ],
+    "violence": [
+      "Institucional",
+      "Psicológica",
+      "Física",
+      "Explotación laboral"
+    ],
+    "power": "Religión, familia y disciplina institucional sobre la sexualidad femenina.",
+    "intersection": "Género, juventud y estigma moral; no se diagnostica discapacidad a personajes sin fuente específica.",
+    "resistance": "Sostener la dignidad y disputar el encierro y el mandato de redención.",
+    "question": "¿Qué permite presentar la explotación como protección moral?",
+    "sources": [
+      "https://collections-search.bfi.org.uk/web/Details/ChoiceFilmWorks/150616056",
+      "https://www.bbc.co.uk/programmes/b01pvb7c"
+    ],
+    "notes": [],
+    "image": "",
+    "resources": []
+  },
+  {
+    "tipo_registro": "pelicula",
+    "criterio_analitico": "Violencias, poder, interseccionalidad, resistencia y pregunta son lectura curatorial fundamentada; no citas ni descripción de escenas no verificadas.",
+    "id": "7",
+    "title": "El color púrpura",
+    "director": "Steven Spielberg",
+    "year": "1985",
+    "country": "Estados Unidos",
+    "kind": "Ficción",
+    "synopsis": "Celie atraviesa abusos y separación familiar y encuentra fuerza y autonomía en sus vínculos con otras mujeres.",
+    "context": "Sur rural estadounidense durante la primera mitad del siglo XX; adaptación de Alice Walker, atravesada por racismo y patriarcado.",
+    "characters": [
+      "Celie",
+      "Nettie",
+      "Shug Avery",
+      "Sofia",
+      "Albert",
+      "Harpo"
+    ],
+    "violence": [
+      "Sexual",
+      "Doméstica",
+      "Psicológica",
+      "Racista y estructural"
+    ],
+    "power": "Familia patriarcal, supremacía blanca y subordinación económica.",
+    "intersection": "Género, raza, clase y vínculos afectivos entre mujeres, sin equiparar automáticamente película y novela.",
+    "resistance": "Solidaridad, reconstrucción de vínculos y autonomía.",
+    "question": "¿Cómo cambia la posibilidad de resistir cuando una mujer deja de estar aislada?",
+    "sources": [
+      "https://catalog.afi.com/Film/67174-THE-COLOR-PURPLE",
+      "https://www.independentcinemaoffice.org.uk/films/the-color-purple/"
+    ],
+    "notes": [
+      "Versión utilizada exclusivamente: 1985; no la adaptación musical de 2023."
+    ],
+    "image": "",
+    "resources": []
+  },
+  {
+    "tipo_registro": "pelicula",
+    "criterio_analitico": "Violencias, poder, interseccionalidad, resistencia y pregunta son lectura curatorial fundamentada; no citas ni descripción de escenas no verificadas.",
+    "id": "8",
+    "title": "Chocó",
+    "director": "Jhonny Hendrix Hinestroza",
+    "year": "2012",
+    "country": "Colombia",
+    "kind": "Ficción",
+    "synopsis": "Una mujer afrocolombiana desplazada sostiene a su familia buscando oro y lavando ropa; conseguir una torta para su hija desencadena el conflicto.",
+    "context": "Río San Juan y Pacífico colombiano: desplazamiento, trabajo precario y distribución desigual del cuidado.",
+    "characters": [
+      "Chocó",
+      "Everlides",
+      "Ramiro, el paisa",
+      "Candelaria",
+      "Jeffrey"
+    ],
+    "violence": [
+      "Económica",
+      "Estructural",
+      "Desigualdad de género en el hogar"
+    ],
+    "power": "Dependencia económica, división sexual del trabajo y desigualdad territorial.",
+    "intersection": "Género, racialización, pobreza, maternidad y desplazamiento.",
+    "resistance": "Trabajo de sostenimiento y búsqueda de dignidad para ella y sus hijos.",
+    "question": "¿Por qué sostener la vida familiar recae sobre quien dispone de menos recursos?",
+    "sources": [
+      "https://www.proimagenescolombia.com/secciones/cine_colombiano/peliculas_colombianas/pelicula_plantilla.php?id_pelicula=2018",
+      "https://www.radionica.rocks/cultura/cine-series/entrevista-jhonny-hendrix-ya-esta-bueno-de-fragmentarnos"
+    ],
+    "notes": [
+      "Radiónica: entrevista del 14-12-2017 que confirma dirección y año y contextualiza la trayectoria; no es una reseña detallada de Chocó. No se atribuyen escenas específicas de agresión a esta entrevista."
+    ],
+    "image": "",
+    "resources": []
+  },
+  {
+    "tipo_registro": "pelicula",
+    "criterio_analitico": "Violencias, poder, interseccionalidad, resistencia y pregunta son lectura curatorial fundamentada; no citas ni descripción de escenas no verificadas.",
+    "id": "9",
+    "title": "Te doy mis ojos",
+    "director": "Icíar Bollaín",
+    "year": "2003",
+    "country": "España",
+    "kind": "Ficción",
+    "synopsis": "Pilar huye de casa con su hijo Juan; Antonio intenta recuperarla mientras la película cuestiona las normas familiares que confunden amor con control.",
+    "context": "España contemporánea, con localizaciones en Toledo; violencia de pareja y mandatos familiares.",
+    "characters": [
+      "Pilar",
+      "Antonio",
+      "Juan",
+      "Ana",
+      "Aurora"
+    ],
+    "violence": [
+      "Física",
+      "Psicológica",
+      "Control coercitivo"
+    ],
+    "power": "Autoridad marital y normas que exigen sostener la pareja a costa de la autonomía.",
+    "intersection": "Género, maternidad y dependencia afectiva y económica como ejes de lectura.",
+    "resistance": "Salida del hogar y búsqueda de una vida propia; no se presenta la separación como decisión fácil.",
+    "question": "¿Cómo reconocer el control cuando se presenta como amor o protección?",
+    "sources": [
+      "https://sede.mcu.gob.es/CatalogoICAA/Peliculas/Detalle?Pelicula=124702",
+      "https://sede.mcu.gob.es/CatalogoICAA/Caratulas/124702/58/P124702.pdf"
+    ],
+    "notes": [],
+    "image": "",
+    "resources": []
+  },
+  {
+    "tipo_registro": "pelicula",
+    "criterio_analitico": "Violencias, poder, interseccionalidad, resistencia y pregunta son lectura curatorial fundamentada; no citas ni descripción de escenas no verificadas.",
+    "id": "10",
+    "title": "Biabu Chupea: un grito en el silencio",
+    "director": "Priscila Padilla",
+    "year": "2020",
+    "country": "Colombia · Bolivia (coproducción según Retina Latina)",
+    "kind": "Documental",
+    "synopsis": "Luz y Claudia, mujeres embera, confrontan las consecuencias de la mutilación genital; Claudia impulsa un espacio de diálogo mediante un proyecto de plantas medicinales.",
+    "context": "Experiencias de mujeres embera-chamí, desplazamiento y relación cuerpo-territorio; no representa a todas las comunidades indígenas.",
+    "characters": [
+      "Luz",
+      "Claudia",
+      "Olivia Charichá"
+    ],
+    "violence": [
+      "Mutilación genital femenina",
+      "Control sobre sexualidad y placer",
+      "Desplazamiento"
+    ],
+    "power": "Normas que regulan el cuerpo y barreras para hablar del daño sin romper los vínculos culturales.",
+    "intersection": "Género, pertenencia indígena, territorio, desplazamiento y acceso a salud.",
+    "resistance": "Diálogo entre mujeres, plantas medicinales y reafirmación cultural compatible con cuestionar la violencia.",
+    "question": "¿Cómo defender la autonomía corporal sin estigmatizar a un pueblo entero?",
+    "sources": [
+      "https://www.retinalatina.org/peliculas/biabu-chupea-priscila-padilla/",
+      "https://www.proimagenescolombia.com/secciones/cine_colombiano/peliculas_colombianas/pelicula_plantilla.php?id_pelicula=2732"
+    ],
+    "notes": [
+      "Título completo confirmado; Biabu Chupea no es el título completo. Retina Latina registra 2020 y Proimágenes 2021: discrepancia conservada, causa exacta no verificada. Apellido de Claudia: Warsona en Retina Latina y Wasorna en Proimágenes; se usa solo el nombre."
+    ],
+    "image": "",
+    "resources": []
+  }
+]

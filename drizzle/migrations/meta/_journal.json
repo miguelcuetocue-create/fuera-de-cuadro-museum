@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796832390021,
+      "tag": "0000_museum_content_and_secure_editing",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796832435240,
+      "tag": "0001_administrator_verified_email_assignment",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796832503535,
+      "tag": "0002_secure_museum_media",
+      "breakpoints": true
+    }
+  ]
+}

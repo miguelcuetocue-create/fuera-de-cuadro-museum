@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Museum architecture
+- Keep the 3D museum on the client-only index route, with scene rendering separate from exhibition data and editor UI, because WebGL cannot render during SSR.
+- Store public content and drafts as separate exhibition records; require database admin policies for every write, because visitor navigation must never grant editing access.
+- Keep media storage references durable and resolve private files to signed URLs on reads, because this workspace blocks public buckets.
+- Keep film research facts and interpretive analysis separate, and label original images as conceptual, because the museum must not imply unverified footage or quotations.

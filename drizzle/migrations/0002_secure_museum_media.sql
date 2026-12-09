@@ -1,0 +1,4 @@
+CREATE POLICY media_read ON storage.objects FOR SELECT TO anon,authenticated USING(bucket_id='exhibition-media');
+CREATE POLICY media_insert ON storage.objects FOR INSERT TO authenticated WITH CHECK(bucket_id='exhibition-media' AND (select public.has_role((select auth.uid()),'admin')));
+CREATE POLICY media_update ON storage.objects FOR UPDATE TO authenticated USING(bucket_id='exhibition-media' AND (select public.has_role((select auth.uid()),'admin'))) WITH CHECK(bucket_id='exhibition-media' AND (select public.has_role((select auth.uid()),'admin')));
+CREATE POLICY media_delete ON storage.objects FOR DELETE TO authenticated USING(bucket_id='exhibition-media' AND (select public.has_role((select auth.uid()),'admin')));

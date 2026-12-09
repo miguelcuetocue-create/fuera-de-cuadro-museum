@@ -1,0 +1,34 @@
+[
+  {
+    "tipo_registro": "fuente_historica_colombiana",
+    "autor": "Comisión de la Verdad",
+    "anio": 2022,
+    "titulo": "Mi cuerpo es la verdad. Experiencias de mujeres y personas LGBTIQ+ en el conflicto armado",
+    "aporte": "Documenta impactos diferenciados de la guerra, violencia sobre los cuerpos y resistencias. Conexión directa con Cuando las aguas se juntan; comparación contextual, no equivalencia de casos, con Señorita María y Chocó.",
+    "url": "https://www.comisiondelaverdad.co/mi-cuerpo-es-la-verdad"
+  },
+  {
+    "tipo_registro": "fuente_historica_colombiana",
+    "autor": "Centro Nacional de Memoria Histórica",
+    "anio": 2017,
+    "titulo": "La guerra inscrita en el cuerpo. Informe nacional de violencia sexual en el conflicto armado",
+    "aporte": "Explica usos de la violencia sexual, arreglos de género, estigmatización y memoria de las víctimas. No prueba que cada violencia doméstica de las ficciones corresponda al conflicto armado.",
+    "url": "https://centrodememoriahistorica.gov.co/la-guerra-inscrita-en-el-cuerpo/"
+  },
+  {
+    "tipo_registro": "fuente_conceptual",
+    "autor": "Kimberlé Crenshaw",
+    "anio": 1989,
+    "titulo": "Demarginalizing the Intersection of Race and Sex",
+    "aporte": "Critica el análisis de un solo eje que invisibiliza a las mujeres negras. Aplicación curatorial: estudiar la articulación de racismo, género y condiciones materiales, no sumar etiquetas.",
+    "url": "https://chicagounbound.uchicago.edu/uclf/vol1989/iss1/8/"
+  },
+  {
+    "tipo_registro": "fuente_conceptual",
+    "autor": "Rita Segato; entrevista publicada por Universidad Nacional de Córdoba",
+    "anio": 2021,
+    "titulo": "La primera desigualdad que se aprende es la desigualdad de género, la desigualdad patriarcal y el mandato patriarcal",
+    "aporte": "Mandato de masculinidad, cuerpo como territorio de disputa y dimensión estructural de la violencia. Aplicación analítica, no explicación causal demostrada de cada personaje.",
+    "url": "https://mujeresquemuevenelmundo.rectorado.unc.edu.ar/2021/07/20/rita-segato-la-primera-desigualdad-que-se-aprende-es-la-desigualdad-de-genero-la-desigualdad-patriarcal-y-el-mandato-patriarcal/"
+  }
+]

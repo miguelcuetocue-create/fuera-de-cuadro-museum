@@ -9,6 +9,10 @@ const buttonVariants = cva(
   {
     variants: {
       variant: {
+        museum: "bg-secondary text-secondary-foreground hover:bg-secondary/90 rounded-none",
+        museumOutline: "border border-foreground/30 bg-transparent text-foreground hover:bg-foreground/10 rounded-none",
+        museumTool: "bg-card/75 text-foreground border border-foreground/15 hover:bg-card rounded-none backdrop-blur-md",
+        google: "bg-google-background text-google-foreground border border-google-border hover:bg-google-background/90 rounded-md",
         default: "bg-primary text-primary-foreground shadow hover:bg-primary/90",
         destructive: "bg-destructive text-destructive-foreground shadow-sm hover:bg-destructive/90",
         outline:

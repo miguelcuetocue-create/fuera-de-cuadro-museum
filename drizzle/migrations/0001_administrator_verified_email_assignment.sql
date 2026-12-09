@@ -1,0 +1,4 @@
+CREATE FUNCTION public.assign_exhibition_admin() RETURNS trigger LANGUAGE plpgsql SECURITY DEFINER SET search_path=public AS $$ BEGIN IF lower(NEW.email)='miguel.cuetocue@correounivalle.edu.co' AND NEW.email_confirmed_at IS NOT NULL THEN INSERT INTO public.user_roles(user_id,role) VALUES(NEW.id,'admin') ON CONFLICT(user_id) DO NOTHING; END IF; RETURN NEW; END $$;
+REVOKE ALL ON FUNCTION public.assign_exhibition_admin() FROM public,anon,authenticated;
+CREATE TRIGGER assign_exhibition_admin AFTER INSERT OR UPDATE OF email_confirmed_at ON auth.users FOR EACH ROW EXECUTE FUNCTION public.assign_exhibition_admin();
+INSERT INTO public.user_roles(user_id,role) SELECT id,'admin' FROM auth.users WHERE lower(email)='miguel.cuetocue@correounivalle.edu.co' AND email_confirmed_at IS NOT NULL ON CONFLICT(user_id) DO NOTHING;
