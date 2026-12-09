@@ -6,7 +6,7 @@ export async function readExhibition(draft=false):Promise<Exhibition|null>{
  const c=data?.content;if(c&&typeof c==='object'&&!Array.isArray(c)&&'rooms' in c&&'films' in c)return c as unknown as Exhibition;return null;
 }
 export async function saveExhibition(exhibition:Exhibition,publish=false){
- const content=JSON.parse(JSON.stringify(exhibition)) as Json;
+ const content=JSON.parse(JSON.stringify(exhibition)) as NonNullable<Json>;
  const version=await supabase.from('exhibition_versions').insert({content});if(version.error)throw version.error;
  const result=await supabase.from('exhibitions').upsert({id:publish?'published':'draft',content,published:publish,updated_at:new Date().toISOString()});if(result.error)throw result.error;
 }
