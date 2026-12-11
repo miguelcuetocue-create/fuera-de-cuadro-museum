@@ -1,3 +1,4 @@
+import { emptyVisual, type VisualData } from './visual-model';
 import filmData from './films.json';
 import references from './references.json';
 import portrait from '@/assets/portrait.asset.json';
@@ -11,7 +12,7 @@ export interface RoomFeatures { reflections: boolean; powerMap: boolean; colombi
 export interface Room { id: string; title: string; short: string; description: string; question: string; topics: string[]; blocks: Block[]; filmIds: string[]; resources: Resource[]; features: RoomFeatures; hidden: boolean; wall: string; image: string }
 export interface Reference { tipo_registro: string; autor: string; anio: number | string; titulo: string; aporte: string; url: string }
 export interface Theme { wall: string; floor: string; accent: string; font: string; lighting: number; transition: number; background: string; text: string; highlight: string; bodyFont: string; titleSize: number; textSize: number; artworkScale: number; showFloorMarkers: boolean; showBench: boolean; showWallTexture: boolean }
-export interface Exhibition { title: string; subtitle: string; introduction: string; rooms: Room[]; films: Film[]; theme: Theme; ui: Record<UiKey, string>; references: Reference[]; heroImage: string }
+export interface Exhibition { title: string; subtitle: string; introduction: string; rooms: Room[]; films: Film[]; theme: Theme; ui: Record<UiKey, string>; references: Reference[]; heroImage: string; visual: VisualData }
 export const conceptImages = [portrait.url, mountain.url, river.url];
 const roomInfo = [
  ['Umbral','Bienvenidos fuera de cuadro','El cine no solamente cuenta historias: abre un espacio para cuestionar las estructuras que determinan cómo viven, deciden, resisten y habitan el mundo las mujeres. Esta exposición propone mirar de nuevo, escuchar y reconocer la capacidad de transformar la realidad.','¿Qué historias han quedado fuera de nuestra mirada?',['Cine','Cuerpos','Resistencias']],
@@ -48,7 +49,7 @@ export function normalizeExhibition(raw:Partial<Exhibition>):Exhibition{
  const films=(raw.films??[]).map(f=>({...f,resources:f.resources??[],characters:f.characters??[],violence:f.violence??[],sources:f.sources??[],notes:f.notes??[]}));
  const ids=films.map(f=>f.id);
  const rooms=(raw.rooms??[]).map((r,i)=>({...r,blocks:r.blocks??[],topics:r.topics??[],filmIds:r.filmIds??defaultFilmIds(i,ids),resources:r.resources??[],features:{...defaultFeatures(i),...(r.features??{})},hidden:r.hidden??false,wall:r.wall??'',image:r.image??''}));
- return {title:raw.title??'FUERA DE CUADRO',subtitle:raw.subtitle??'',introduction:raw.introduction??'',films,rooms,theme:{...themeDefaults,...(raw.theme??{})},ui:{...uiDefaults,...(raw.ui??{})},references:raw.references??(references as Reference[]),heroImage:raw.heroImage??''};
+ return {title:raw.title??'FUERA DE CUADRO',subtitle:raw.subtitle??'',introduction:raw.introduction??'',films,rooms,theme:{...themeDefaults,...(raw.theme??{})},ui:{...uiDefaults,...(raw.ui??{})},references:raw.references??(references as Reference[]),heroImage:raw.heroImage??'',visual:{...emptyVisual(),...raw.visual}};
 }
 export const initialExhibition: Exhibition = normalizeExhibition({
  title:'FUERA DE CUADRO', subtitle:'las historias que el cine nos obliga a mirar',
